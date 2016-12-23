@@ -18,3 +18,10 @@ Open Source JavaScript Framework to build web applications in HTML & Javascript.
 * For fast mobile views, it uses server side render
 * Uses loosely coupled software connection. 
   
+###Development Environment
+* Angular uses TypeScript which is primary language for developing Angular applications
+* TypeScript is superset of Javascript. Typescript code is less prone to errors.
+
+###Installation
+* npm
+ 
